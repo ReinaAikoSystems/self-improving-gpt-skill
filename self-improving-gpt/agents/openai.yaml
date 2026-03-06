@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Self-Improving GPT
+  short_description: Capture errors and learnings, then promote durable rules.
+  default_prompt: Log key failures and corrections to .learnings/, track recurrence, and promote proven patterns to AGENTS.md, TOOLS.md, or SOUL.md.
